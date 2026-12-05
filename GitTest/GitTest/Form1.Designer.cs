@@ -44,7 +44,6 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(0, 0, 192);
             ClientSize = new Size(800, 450);
             Controls.Add(button1);
             Name = "Form1";
